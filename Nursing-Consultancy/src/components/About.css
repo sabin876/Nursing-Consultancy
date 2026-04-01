@@ -1,0 +1,95 @@
+.about {
+  padding: 100px 0;
+}
+
+.about__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 80px;
+}
+
+.about__image-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.about__img {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.about__experience {
+  position: absolute;
+  bottom: 40px;
+  right: 0;
+  background-color: var(--primary);
+  color: var(--white);
+  padding: 24px 32px;
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-lg);
+  z-index: 2;
+}
+
+.exp-number {
+  font-size: 2.2rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--secondary);
+}
+
+.exp-text {
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-top: 4px;
+}
+
+.about__pillars {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-bottom: 40px;
+}
+
+.about__pillar {
+  display: flex;
+  gap: 20px;
+}
+
+.about__pillar-icon {
+  width: 52px;
+  height: 52px;
+  background-color: var(--secondary-light);
+  color: var(--secondary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.about__pillar h4 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 4px;
+}
+
+.about__pillar p {
+  font-size: 0.95rem;
+  color: var(--text-medium);
+  line-height: 1.5;
+}
+
+@media (max-width: 968px) {
+  .about__inner {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+}
